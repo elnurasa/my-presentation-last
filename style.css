@@ -1,0 +1,464 @@
+/* ========== RESET & BASE ========== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #fff;
+  color: #1e293b;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* ========== LAYOUT ========== */
+.slide-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 32px 12px 32px;
+}
+
+/* ========== NAV BAR ========== */
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #0d9488;
+}
+
+.nav-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #0d9488;
+}
+
+.nav-next {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #64748b;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.nav-next:hover {
+  color: #0d9488;
+  background: #e6f7f6;
+}
+
+.nav-next svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ========== HEADLINE ========== */
+.headline {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+/* ========== MAIN GRID ========== */
+.main-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 24px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+/* ========== OBJECTIVE BOX ========== */
+.objective-box {
+  background: #e6f7f6;
+  border: 1px solid #99f6e4;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.objective-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #0d9488;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.objective-icon svg {
+  width: 18px;
+  height: 18px;
+  color: #fff;
+}
+
+.objective-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #115e59;
+  margin-bottom: 2px;
+}
+
+.objective-text {
+  font-size: 11px;
+  color: #0f766e;
+  line-height: 1.5;
+}
+
+/* ========== FORMULA BAR ========== */
+.formula-bar {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 14px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  flex-shrink: 0;
+}
+
+.formula-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.formula-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 4px;
+}
+
+.formula-amber {
+  color: #fbbf24;
+}
+
+/* ========== COST LAYER ROW ========== */
+.cost-row {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.cost-card {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cost-card-header {
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cost-card-body {
+  padding: 10px 14px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.cost-card-desc {
+  font-size: 10px;
+  color: #64748b;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.cost-card-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 10px;
+  flex: 1;
+}
+
+.cost-subheader {
+  font-weight: 600;
+  color: #334155;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.cost-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #64748b;
+  margin-bottom: 1px;
+}
+
+.cost-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cost-badge {
+  display: inline-flex;
+  align-self: center;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+  border: 1px solid;
+  margin-top: 6px;
+}
+
+/* Color variants */
+.card-green .cost-card-header { background: #f0fdf4; border-left: 4px solid #16a34a; color: #15803d; }
+.card-teal .cost-card-header { background: #e6f7f6; border-left: 4px solid #0d9488; color: #0f766e; }
+.card-amber .cost-card-header { background: #fef3c7; border-left: 4px solid #d97706; color: #b45309; }
+
+.dot-green { background: #16a34a; }
+.dot-teal { background: #0d9488; }
+.dot-amber { background: #d97706; }
+
+.badge-green { background: #dcfce7; color: #15803d; border-color: #86efac; }
+.badge-teal { background: #ccfbf1; color: #0f766e; border-color: #5eead4; }
+.badge-amber { background: #fef3c7; color: #b45309; border-color: #fcd34d; }
+
+/* ========== PLUS ICON ========== */
+.plus-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.plus-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plus-circle svg {
+  width: 14px;
+  height: 14px;
+  color: #475569;
+}
+
+/* ========== DELIVERABLES ========== */
+.deliverables-section h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.deliverables-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.deliverable-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  padding: 12px;
+  border-top: 3px solid #0d9488;
+}
+
+.deliverable-card h3 {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.deliverable-card ul {
+  list-style: none;
+}
+
+.deliverable-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 11px;
+  color: #475569;
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+
+.deliverable-card li svg {
+  width: 12px;
+  height: 12px;
+  color: #0d9488;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* ========== RIGHT SIDEBAR ========== */
+.sidebar-header {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 2px;
+}
+
+.sidebar-sub {
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.domain-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.domain-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.domain-card svg {
+  width: 16px;
+  height: 16px;
+  color: #0d9488;
+  flex-shrink: 0;
+}
+
+.domain-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: #334155;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.domain-desc {
+  font-size: 9px;
+  color: #94a3b8;
+}
+
+/* ========== ACTION BUTTONS ========== */
+.action-buttons {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn-teal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  background: #0d9488;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.btn-teal:hover {
+  background: #0f766e;
+  box-shadow: 0 4px 12px rgba(13,148,136,0.25);
+}
+
+.btn-teal svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  flex-shrink: 0;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 8px;
+  padding-top: 8px;
+  text-align: center;
+}
+
+.footer span {
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+/* ========== SCROLLBAR ========== */
+.left-col::-webkit-scrollbar,
+.right-col::-webkit-scrollbar { width: 4px; }
+.left-col::-webkit-scrollbar-thumb,
+.right-col::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1024px) {
+  .main-grid { grid-template-columns: 1fr; }
+  .right-col { display: none; }
+}
